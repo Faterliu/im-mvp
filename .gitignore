@@ -1,0 +1,22 @@
+# Go
+backend/im-server
+backend/*.exe
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local IDE and operating-system files
+.vscode/
+.idea/
+*.log
+Thumbs.db
+
+# Deployment artifacts
+release/im-server
+release/*.exe
